@@ -2,8 +2,10 @@
 
 > The practical Substack-to-LinkedIn API flow is: extract the source idea, adapt it for LinkedIn, preview the post, schedule it, publish through LinkedIn OAuth, and record attribution. This repo documents the API pattern and links to Narrareach for writers who want the workflow already hosted.
 
-**Primary keyword:** substack to linkedin api  
-**Search intent:** Writers and developers searching for Substack to LinkedIn automation, Substack LinkedIn API, cross-post Substack to LinkedIn, and LinkedIn scheduler.  
+**Primary keyword:** substack to linkedin api
+
+**Search intent:** Writers and developers searching for Substack to LinkedIn automation, Substack LinkedIn API, cross-post Substack to LinkedIn, and LinkedIn scheduler.
+
 **Updated:** May 2026
 
 ## Direct Answer
